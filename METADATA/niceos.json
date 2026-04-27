@@ -1,0 +1,145 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:influxdata:telegraf:*:*:*:*:*:*:*:*",
+      "reason": "github influxdata/telegraf"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:telegraf:telegraf:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "go",
+      "systemd-devel",
+      "unzip"
+    ],
+    "Requires": [
+      "logrotate",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/telegraf@1.35.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "341af286f711860a977917b7afd5bd15b64e6ef36aad0a326d5b7c32c660f351",
+  "metadata_format": 2,
+  "package_dir": "telegraf",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/telegraf.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v1.35.3.tar.gz",
+        "gost12": "84f732dada231f77d500bb91d088718611b2e0e68c90c61146412df328d3ea49",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v1.35.3.tar.gz",
+        "remote_url": "https://github.com/influxdata/telegraf/archive/refs/tags/v1.35.3.tar.gz",
+        "sha256": "08daec0e5682e5066fac2e2d57c6d82a32e53271600cee91746868b09ad6391a",
+        "size": 4891296,
+        "token": "https://github.com/influxdata/telegraf/archive/refs/tags/v1.35.3.tar.gz",
+        "wanted": "v1.35.3.tar.gz"
+      },
+      {
+        "dst_name": "telegraf.conf",
+        "gost12": "80a27cb49c6b67cb788cbc4b710720149fd19a4a55660a11be23a940dace90ce",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "telegraf.conf",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/telegraf/telegraf.conf",
+        "sha256": "484e08202e348b0af6e53c178b4eadbb18568c7363c10cc92a1add5aece6750f",
+        "size": 51252,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/telegraf/telegraf.conf",
+        "wanted": "telegraf.conf"
+      },
+      {
+        "dst_name": "telegraf.sysusers",
+        "gost12": "761b35f497cb96c517a7028bcec2e5b0fcf0ea9bea9b553fbe573418c46bea94",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "telegraf.sysusers",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/telegraf/telegraf.sysusers",
+        "sha256": "01aabdbf0ab00c18870802b67f1e0f81eb3ddbc9d7670c0e1b60cc4529d42bc3",
+        "size": 69,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/telegraf/telegraf.sysusers",
+        "wanted": "telegraf.sysusers"
+      },
+      {
+        "dst_name": "fix-compile-error.patch",
+        "gost12": "7486c40221b3a2ae6be28acb77ff3a0a22756af9ce3d5dc897ffb411ab448040",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "fix-compile-error.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/telegraf/fix-compile-error.patch",
+        "sha256": "a8ade8bba450c6bbd997bca124e9837fe3678f6e1cdff31beca84772802af50f",
+        "size": 850,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/telegraf/fix-compile-error.patch",
+        "wanted": "fix-compile-error.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 3,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.35.3-1",
+    "gost12": "3f179d9ed9bc0bd1a329a5aaf7a417f3247500b2fb4996e74612cd4953a981b5",
+    "license": "MIT",
+    "name_tag": "telegraf",
+    "preprocessed_sha256": "04e11f451c398aac8ae9f64dfff94488865759e94bf064b5b4ba2bb84907359e",
+    "release": "1",
+    "sha256": "e2c681ffe73154793971b0cc06a51ad1be2969a3da8356710b8eec2a05c5c659",
+    "summary": "Monitoring agent and metrics collector for analysis and visualization",
+    "url": "https://github.com/influxdata/telegraf",
+    "version": "1.35.3"
+  },
+  "upstream_hints": {
+    "github": [
+      "influxdata/telegraf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "raw.githubusercontent.com"
+    ]
+  }
+}
