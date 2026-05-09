@@ -104,9 +104,7 @@ systemctl daemon-reload
 
 %changelog
 * Sat May 09 2026 NiceOS Team <support@niceos.ru> - 1.35.4-1
-- EN: * Sat May 09 2026 NiceOS Team <niceos@ncsgp.ru> - 1.35.4-1
 - Update to upstream 1.35.4: bugfixes for agent --test help text, gNMI empty updates, and redfish HTTP error logging.
-- RU: * Sat May 09 2026 NiceOS Team <niceos@ncsgp.ru> - 1.35.4-1
 - Обновление до upstream 1.35.4: исправления текста help для agent --test, обработки пустых updates в gNMI и логирования адреса при HTTP error в redfish.
 
 
