@@ -2,7 +2,7 @@
 %global plugin_ver    1.4.0
 
 Name:           telegraf
-Version:        1.35.3
+Version:        1.35.4
 Release:        1%{?dist}
 Summary:        Monitoring agent and metrics collector for analysis and visualization
 Summary(ru):    Агент мониторинга и сбора метрик для анализа и визуализации
@@ -103,5 +103,10 @@ systemctl daemon-reload
 %dir %attr(0770,root,%{name}) %{_sharedstatedir}/%{name}
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 1.35.4-1
+- Update to upstream 1.35.4: bugfixes for agent --test help text, gNMI empty updates, and redfish HTTP error logging.
+- Обновление до upstream 1.35.4: исправления текста help для agent --test, обработки пустых updates в gNMI и логирования адреса при HTTP error в redfish.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.35.3-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)

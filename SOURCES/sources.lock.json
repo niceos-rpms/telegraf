@@ -59,7 +59,7 @@
     "dir": "telegraf",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "1.35.3-1",
+    "evr": "1.35.4-1",
     "name": "telegraf",
     "release": "1",
     "version": "1.35.3"
